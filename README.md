@@ -7,7 +7,7 @@ It displays personal details, skills, education, experience, and social media li
 
 ## 🔗 Project URL
 
-👉 **Live Website:** https://single-page-cvxasdada.netlify.app/
+👉 **Live Website:** [https://single-page-cvxasdada.netlify.app/]
 
 *(Replace this with your actual deployed project link — GitHub Pages / Netlify / etc.)*
 
